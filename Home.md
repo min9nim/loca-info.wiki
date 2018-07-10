@@ -1,6 +1,6 @@
 # What is loca-info
 간단한 지역정보 안내 서비스(loca 는 local의 축약형)  
-https://loca-info.heroku.com
+http://loca-info.heroku.com
 
 ## 개발환경 세팅
 npm start 는 5000 번 포트로 실행됩니다
