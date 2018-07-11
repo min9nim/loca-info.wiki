@@ -2,12 +2,13 @@
 간단한 지역정보 안내 서비스(loca 는 local의 축약형)  
 https://loca-info.herokuapp.com
 
+<br>
+
 ## 개발환경 세팅
 #### 먼저 heroku 개발환경 설치가 필요합니다
 1. heroku 계정생성
 1. heroku-cli 설치
 1. heroku login
-
 
 #### 로컬 저장소 생성
 ```sh
@@ -26,6 +27,7 @@ $ npm run dev-server
 ```
 http://localhost:7777 로 접근
 
+<br>
 
 ## 운영 배포
 ```
